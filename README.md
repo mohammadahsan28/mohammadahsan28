@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Mohammad Ahsan Ansari 👋
 
-<!--
-**mohammadahsan28/mohammadahsan28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Science & AI Student | Aspiring Data Analyst | Machine Learning Enthusiast
 
-Here are some ideas to get you started:
+🎓 Currently pursuing B.Sc. in Data Science & AI at Bhavan's College, Mumbai.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Data Analytics, Machine Learning, Artificial Intelligence and Python Development.
+
+🌱 Currently improving my skills in Python, SQL, Statistics and Machine Learning.
+
+🛠️ I enjoy working on real-world datasets, building predictive models and developing interactive data applications.
+
+### Technical Skills
+
+- **Programming:** Python, SQL
+- **Data Analysis:** Pandas, NumPy, Excel
+- **Machine Learning:** Scikit-learn, Regression, KNN
+- **Visualization:** Matplotlib
+- **Deployment:** Streamlit
+- **Tools:** Jupyter Notebook, VS Code, Git, GitHub
+
+### Featured Projects
+
+- 🚗 Vehicle Fuel Efficiency Prediction
+- 🏭 Machine Failure Prediction
+- 🍷 Wine Type Prediction
+- 💰 Salary Prediction
+
+### Connect With Me
+
+- LinkedIn: https://linkedin.com/in/mohammad-ahsan28
+- GitHub: https://github.com/mohammadahsan28
+- Email: mohdahsann302@gmail.com
+
+I'm always interested in learning, collaborating and exploring internship opportunities in Data Science, Data Analytics and AI/ML.
